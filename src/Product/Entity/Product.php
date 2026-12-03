@@ -73,7 +73,7 @@ class Product
 
         $multiplier = match ($type) {
             Type::Access->value, Type::Cheatsheet->value => 1.0,
-            Type::File->value => 1.75,
+            Type::File->value => 1.00,
             default =>  throw new \DomainException('Unsupported price type: ' . $type)
         };
         $value = $basePrice->getValue() * $multiplier;
